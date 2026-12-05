@@ -1,7 +1,7 @@
 # DevCrew — Multi-Agent AI Software Engineering Team.
 
 A polished hackathon prototype demonstrating a collaborative multi-agent AI engineering platform.  
-
+ 
 ## Concept   
 
 DevCrew is a team of specialized AI agents that collaborate on real software engineering tasks: 
