@@ -23,7 +23,7 @@ Frontend (Next.js + React + Tailwind)
 FastAPI Backend (Agent Orchestration + SSE Streaming)
       │ 
       ├── Planner Agent
-      ├── Coder Agent
+      ├── Coder Agent 
       ├── Reviewer Agent
       ├── Tester Agent
       └── Safe Python Sandbox
