@@ -6,7 +6,7 @@ A polished hackathon prototype demonstrating a collaborative multi-agent AI engi
 
 DevCrew is a team of specialized AI agents that collaborate on real software engineering tasks: 
 
-- **Planner Agent** — Decomposes requirements
+- **Planner Agent** — Decomposes requirements 
 - **Coder Agent** — Writes and fixes code
 - **Reviewer Agent** — Reviews against requirements 
 - **Tester Agent** — Runs real Python tests in a safe sandbox
