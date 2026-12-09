@@ -34,7 +34,7 @@ FastAPI Backend (Agent Orchestration + SSE Streaming)
 ### 1. Clone & Install 
 
 ```bash
-git clone https://github.com/your-user/devcrew.git
+git clone https://github.com/your-user/devcrew.git 
 cd devcrew 
 npm install 
 ``` 
