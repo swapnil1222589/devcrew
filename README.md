@@ -42,7 +42,7 @@ npm install
 ### 2. Environment 
 
 ```bash 
-cp .env.example .env
+cp .env.example .env 
 ```
 
  The default backend URL is `http://localhost:8000`. 
