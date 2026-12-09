@@ -26,7 +26,7 @@ FastAPI Backend (Agent Orchestration + SSE Streaming)
       ├── Coder Agent 
       ├── Reviewer Agent
       ├── Tester Agent
-      └── Safe Python Sandbox
+      └── Safe Python Sandboxs
 ``` 
 
 ## Quick Start
