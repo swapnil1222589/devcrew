@@ -52,7 +52,7 @@ cp .env.example .env
 ```bash
 # In a new terminal 
 pip install -r backend/requirements.txt
-python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload 
 ```
 
 ### 4. Start Frontend
